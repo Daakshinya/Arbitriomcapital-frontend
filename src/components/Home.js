@@ -134,10 +134,10 @@ const Home = () => {
       <div className="relative z-10 container mx-auto px-6 py-20">
         <div className="text-center mb-16 animate-fade-in">
           <h1 className="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-gradient-x">
-            🚀 AuctionPro
+            🚀 ArbitriomCapital
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Next-Generation UI/UX Components for Premium Auction Platform
+            Next-Generation UI/UX Components for Premium ArbitriomCapital Platform
           </p>
           
           {/* Hero stats with counter animation */}
